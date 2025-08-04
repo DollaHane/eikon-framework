@@ -1,0 +1,52 @@
+.heading {
+  padding: 2rem;
+}
+
+.eikon_card_container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.eikon_card {
+  width: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.eikon_card_image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  background-color: hsl(0, 0%, 89%);
+  border-radius: 2rem;
+}
+
+.lucide_image {
+  width: 50%;
+  height: 50%;
+  stroke: white;
+  margin: 0 auto;
+}
+
+.eikon_card_title {
+  width: 100%;
+  font-size: large;
+  font-weight: bold;
+  margin-top: 3rem;
+}
+
+.eikon_card_description {
+  width: 100%;
+}
+
+/* @media (min-width: 600px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 900px) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+} */

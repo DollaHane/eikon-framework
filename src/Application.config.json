@@ -1,0 +1,40 @@
+{
+  "project_file": "eikon-plugin.php",
+  "pages": [
+    {
+      "main_page": {
+        "component_id": "main-page",
+        "component_name": "MainPage",
+        "menu_slug": "eikon_main_menu_page",
+        "register_script_handle": "main_menu_script",
+        "register_style_handle": "main_menu_styles",
+        "build_output": "index.js",
+        "css_output": "index.css"
+      }
+    },
+    {
+      "settings_page": {
+        "component_id": "settings-page",
+        "component_name": "SettingsPage",
+        "menu_slug": "eikon_settings_page",
+        "register_script_handle": "settings_menu_script",
+        "register_style_handle": "settings_menu_styles",
+        "build_output": "index.js",
+        "css_output": "index.css"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "eikon_block": {
+        "component_id": "eikon-block",
+        "component_name": "Block",
+        "register_script_handle": "eikon-block-react-script",
+        "register_style_handle": "eikon-block-styles",
+        "register_block_handle": "eikon-block",
+        "build_output": "index.js",
+        "css_output": "index.css"
+      }
+    }
+  ]
+}

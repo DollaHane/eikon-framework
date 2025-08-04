@@ -1,0 +1,44 @@
+{
+    "name": "eikon/plugin",
+    "description": "Eikon Wordpress plugin developement starter kit.",
+    "type": "plugin",
+    "require": {
+        "symfony/process": "^5.4",
+        "coenjacobs/mozart": "^0.7.1"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Shane Hubsch",
+            "email": "shane@buildsoftware.co.za"
+        }
+    ],
+    "minimum-stability": "stable",
+    "extra": {
+        "mozart": {
+            "dep_namespace": "Eikon\\Plugin\\Dependencies\\",
+            "dep_directory": "/includes/Dependencies/",
+            "classmap_directory": "/includes/classes/dependencies/",
+            "classmap_prefix": "Eikon_Plugin_",
+            "packages": [
+                "symfony/console",
+                "symfony/process"
+            ]
+        }
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "\"vendor/bin/mozart\" compose",
+            "composer dump-autoload"
+        ],
+        "post-update-cmd": [
+            "\"vendor/bin/mozart\" compose",
+            "composer dump-autoload"
+        ]
+    }
+}

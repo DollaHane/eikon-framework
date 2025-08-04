@@ -1,0 +1,29 @@
+{
+  "name": "eikon-framework",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Framework for Wordpress developement.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node esbuild.config.js",
+    "wp:build": "wp-scripts build",
+    "wp:start": "wp-scripts start"
+  },
+  "author": "Shane Hubsch <shane@buildsoftware.co.za>",
+  "license": "MIT",
+  "dependencies": {
+    "@wordpress/blocks": "^14.15.0",
+    "@wordpress/scripts": "^30.19.0",
+    "lucide-react": "^0.525.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.6",
+    "typescript": "^5.8.3"
+  }
+}
